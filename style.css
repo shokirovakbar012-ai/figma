@@ -1,0 +1,168 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Prosto+One&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 1600px;
+
+}
+
+.navbar {
+  background: #282828;
+  height: 65px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar ul {
+  margin-right: 683px;
+  font-family: Montserrat;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  color: #ffffff;
+  list-style: none;
+  margin-left: 30px;
+  gap: 30px;
+  display: flex;
+}
+
+.img1 {
+  margin-left: 245px;
+}
+
+.imgs2 {
+  gap: 25px;
+  display: flex;
+}
+
+.oybek {
+  background: url(/imgs/Header.png);
+  height: 700px;
+}
+
+.oybek h1 {
+  color: #ffffff;
+  font-family: Prosto One;
+  font-weight: 400;
+  font-size: 100px;
+  line-height: 75px;
+  letter-spacing: 0%;
+  padding-top: 204px;
+  display: flex;
+  justify-content: center;
+}
+
+.oybek button {
+  height: 50px;
+  width: 200px;
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  margin-left: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  gap: 11px;
+  border-radius: 10px;
+  padding: 13px;
+  border: none;
+}
+.body p {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 22px;
+  margin-right: -16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  width: 538px;
+  height: 120px;
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 22px;
+  color: #ffffff;
+  line-height: 100%;
+  letter-spacing: 0%;
+ 
+}
+.body {
+  display: flex;
+  margin-top: 63px;
+  justify-content: flex-end;
+  gap: 30px;
+ 
+}
+.body img{
+  margin-top: -33px;
+}
+.content {
+  background: #151515;
+}
+
+.hello p{
+  margin-top: 200px;
+  font-family: Montserrat;
+font-weight: 500;
+font-size: 22px;
+color: #ffffff;
+line-height: 100%;
+letter-spacing: 0%;
+  width: 540px;
+  height: 107px;
+margin-left: 815px;
+display: flex;
+}
+.hello img{
+  display: flex;
+  height: 408px;
+  width: 457px;
+  
+margin-top: -272px;
+margin-left: 271px;
+
+
+  
+}
+.bye {
+  display: flex;
+  
+  gap: 30px;
+  margin-top: 50px;
+}
+.bye img{
+  margin-left: 173px;
+}
+.bye .s{
+  font-family: Montserrat;
+font-weight: 700;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: right;
+color: #ffffff;
+width: 333px;
+height: 120px;
+gap:115px ;
+}
+.bye .f{
+  font-family: Montserrat;
+font-weight: 700;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: right;
+color: #ffffff;
+width: 333px;
+height: 120px;
+margin-left: 88px;
+}
