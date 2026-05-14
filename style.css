@@ -233,14 +233,14 @@ margin-top: 22px;
   height: 215px;
   display: flex;
   align-items: center;
-  /* Центрирует список по горизонтали внутри шапки */
+
   justify-content: center; 
 }
 
 .navbar1 ul {
   width: 100%;
  width: 1600px;
-  /* Убран огромный margin-right */
+  
   margin: 0 auto; 
   padding: 0 30px;
   font-family: 'Montserrat', sans-serif;
@@ -251,7 +251,7 @@ margin-top: 22px;
   list-style: none;
   gap: 30px;
   display: flex;
-  /* Распределяет элементы списка равномерно */
+
   justify-content: center; 
 }
 
